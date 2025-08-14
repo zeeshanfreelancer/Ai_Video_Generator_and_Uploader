@@ -1,0 +1,120 @@
+.video-preview-card {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.video-preview-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.video-thumbnail-container {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 Aspect Ratio */
+  background-color: #000;
+}
+
+.video-thumbnail {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.play-button:hover {
+  opacity: 1;
+}
+
+.video-info {
+  padding: 15px;
+  flex-grow: 1;
+}
+
+.video-title {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  color: #2c3e50;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.video-description {
+  margin: 0 0 10px 0;
+  font-size: 0.8rem;
+  color: #7f8c8d;
+  line-height: 1.4;
+}
+
+.video-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #95a5a6;
+}
+
+.video-actions {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.action-button {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.upload-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-right: 1px solid #eee;
+}
+
+.upload-button:hover {
+  background-color: #2980b9;
+}
+
+.delete-button {
+  background-color: #f8f9fa;
+  color: #e74c3c;
+  border: none;
+}
+
+.delete-button:hover {
+  background-color: #f1f1f1;
+}
